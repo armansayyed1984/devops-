@@ -1,0 +1,19 @@
+DAY 3: LINUX COMMANDS
+
+1. ls - List files and folders
+2. cd - Change directory
+3. mkdir - Create a folder
+4. touch - Create a file
+5. cat - Display file content
+6. grep - Search specific text
+7. find - Find files
+8. chmod - Change file permissions
+9. chown - Change file ownership
+10. top - Monitor running processes
+11. ps - Display running processes
+
+Practice:
+- Created folders
+- Created files
+- Searched text
+- Practised Linux commands
